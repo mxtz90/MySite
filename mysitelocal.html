@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My First Website</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; }
+    header { text-align:center; margin-bottom: 30px; }
+    .btn { display:inline-block; padding:10px 16px; background:#0078d4; color:white; border-radius:6px; text-decoration:none; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to my website</h1>
+    <p>This site is published with GitHub Pages.</p>
+  </header>
+
+  <p>Hello — this is a simple webpage. Edit <code>index.html</code> to change this text.</p>
+
+  <p><a class="btn" href="#" onclick="alert('You clicked!')">Click me</a></p>
+
+  <footer style="margin-top:40px;color:#666;font-size:0.9em">
+    &copy; <span id="year"></span> MySite
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
